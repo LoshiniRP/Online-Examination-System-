@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+### Reg No: 212225230155
+### Name: R P Loshini
+### Date: 02.12.2026
 
 
 # AIM:
@@ -18,8 +18,6 @@ To develop the Online Examination System using Star UML.
 
 5.Examiners and administrators require tools to create question banks, set exam parameters (duration, marking, randomization), monitor exam activity, and automate result evaluation.
 
-UML DIAGRAMS
-
 # USE CASE DIAGRAM
 
 A use case diagram is a graphical depiction of a user's possible interactions with a system. The use cases are represented by either circles or ellipses. The actors are often shown as stick figures.
@@ -27,7 +25,8 @@ A use case diagram is a graphical depiction of a user's possible interactions wi
 UML is the modeling toolkit that you can use to build your diagrams. Use cases are represented with a labeled oval shape.
 
 Stick figures represent actors in the process, and the actor's participation in the system is modeled with a line between the actor and use case.
-# UML use case diagrams are ideal for:
+
+#### UML use case diagrams are ideal for:
 
 Representing the goals of system-user interactions
 
@@ -37,13 +36,7 @@ Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
 
-
-
-
-
-
-
-# CLASS DIAGRAM
+### CLASS DIAGRAM
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
 
@@ -58,17 +51,14 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
-
-# COMMUNICTION DIAGRAM:
+### COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
-
-
-# PACKAGE DIAGRAM:
+### PACKAGE DIAGRAM:
 
 Package diagrams are structural diagrams used to show the organization and arrangement of various model elements in the form of packages. A package is a grouping of related UML elements, such as diagrams, documents, classes, or even other packages. Each element is nested within the package, which is depicted as a file folder within the diagram, then arranged hierarchically within the diagram. Package diagrams are most commonly used to provide a visual
 
@@ -77,13 +67,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
-
-
-
-
-
-
-# ACTIVITY DIAGRAM:
+### ACTIVITY DIAGRAM:
 
 The Unified Modeling Language includes several subsets of diagrams, including structure diagrams, interaction diagrants, and behavior diagrams. Activity diagrams, along with use case and state machine diagrams, are considered behavior diagrams because they describe what must happen in the system being modeled.
 
@@ -96,17 +80,14 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
-
-
-
-# SEQUENCE DIAGRAM
+### SEQUENCE DIAGRAM
 
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
 
 
-# BENEFITS OF SEQUENCE DIAGRAM
+#### BENEFITS OF SEQUENCE DIAGRAM
 
 Sequence diagrams can be useful references for businesses and other organizations. Try drawing a sequence diagram to:
 
@@ -117,11 +98,25 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 Plan and understand the detailed functionality of an existing or future scenario.
 
 
+# UML DIAGRAMS
+1. Use Case Diagram <br>
+<img width="1164" height="915" alt="image" src="https://github.com/user-attachments/assets/986d0304-4e18-44b6-ab17-e227237866ab" />
 
+2. Class Diagram <br>
+<img width="977" height="674" alt="image" src="https://github.com/user-attachments/assets/2b64a3c1-646d-4349-965b-89ddd44ea020" />
 
+3. Activity Diagram <br>
+<img width="657" height="957" alt="image" src="https://github.com/user-attachments/assets/1e202558-7692-4d57-aa92-3a63a3b9d4e0" />
+
+4. Sequence Diagram <br>
+<img width="1225" height="797" alt="image" src="https://github.com/user-attachments/assets/88f12790-7ef5-495c-94d8-5224b7e03552" />
+
+5. Communication Diagram <br>
+<img width="1197" height="766" alt="image" src="https://github.com/user-attachments/assets/890d21ef-6a5a-4ce3-8b5b-af6b579f9dee" />
+
+6. Package Diagram <br>
+<img width="964" height="685" alt="image" src="https://github.com/user-attachments/assets/46ec6e54-d172-44c0-be60-3e19971fa52a" />
 
 
 # RESULT
-
 Thus the project to develop Online Examination system was developed using Star UML Software is done successfully.
-
